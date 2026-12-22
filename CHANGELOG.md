@@ -6,6 +6,11 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Website card (`site.yml`): names the origin of the library, the fork of isotp-c by Li Shen
+  and Simon Cahill.
+
 ## [2.0.1] - 2026-10-26
 
 Version 2.0.0 was tagged but not published as a GitHub Release, and its tag cannot be

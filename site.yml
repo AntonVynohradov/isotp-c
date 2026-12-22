@@ -15,7 +15,8 @@ summary: >-
 
 # Shown on the Projects page only (max. 8).
 features:
-  - "Version 2: rewritten with a layered codec + link API; time is an argument, no clock or platform calls"
+  - "Started as a fork of isotp-c by Li Shen and Simon Cahill; version 2 is a rewrite with a layered codec + link API"
+  - "Time is an argument: no clock or platform calls"
   - "82 unit tests at 100 % line and branch coverage, 62 integration tests against a Python twin"
   - "Cppcheck MISRA C:2012 gate in CI with 0 violations and a documented deviation register"
   - "Examples for bare metal, Linux SocketCAN and Zephyr"
